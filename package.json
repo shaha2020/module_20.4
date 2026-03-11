@@ -1,0 +1,24 @@
+{
+  "name": "sf-ts-final-task",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmitrykurmanov/SF-TS-Final-Task.git"
+  },
+  "author": "",
+  "bugs": {
+    "url": "https://github.com/dmitrykurmanov/SF-TS-Final-Task/issues"
+  },
+  "homepage": "https://github.com/dmitrykurmanov/SF-TS-Final-Task#readme",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
